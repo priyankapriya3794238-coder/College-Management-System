@@ -1,0 +1,31 @@
+COLLEGE STUDENT DETAILS
+
+Student 1
+Name: Arun Kumar
+Roll Number: 101
+Department: Computer Science
+Email: arun101@gmail.com
+
+Student 2
+Name: Priya Sharma
+Roll Number: 102
+Department: Information Technology
+Email: priya102@gmail.com
+
+Student 3
+Name: Rahul Raj
+Roll Number: 103
+Department: Computer Applications
+Email: rahul103@gmail.com
+
+Student 4
+Name: Sneha Devi
+Roll Number: 104
+Department: Data Science
+Email: sneha104@gmail.com
+
+Student 5
+Name: Karthik M
+Roll Number: 105
+Department: Artificial Intelligence
+Email: karthik105@gmail.com
